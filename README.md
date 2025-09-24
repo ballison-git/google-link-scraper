@@ -1,8 +1,7 @@
 # google-link-scraper
-Script that uses google custom search engine and google api to compile a csv file of 
-first 30 pages to pop up. Particularly useful for searching for graduate roles. 
+Script that uses google custom search engine and google api to compile a csv file of first 30 pages to pop up. 
 
-Infact attached is a csv for the search query 'Graduate Data Scientist Programme 2026' .
+Particularly useful for searching for graduate roles. Attached is an example csv for the search query 'Graduate Data Scientist Programme 2026' .
 
 ### Requirements
 
